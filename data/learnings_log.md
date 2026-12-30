@@ -709,3 +709,9 @@ BLOCKER: nothing has posted for 72 days (last post Oct 19 8:41 PM PT). A post wa
 Fix: regenerate IG_ACCESS_TOKEN by hand and update the repo secret. The weekly refresh cannot do it.
 Second problem: GitHub runs the "hourly" jobs only every 4-8 hours. Of the 4 post runs since the last readout, only that one landed in a window (the others: Dec 29 9:57 AM, 3:32 PM, Dec 30 6:19 AM PT), so some slots will be missed even with a new token.
 The daily data job is hit the same way: its last analysis was Dec 19 (latest run was 1:51 AM PT today, before its 9am hour).
+
+## 2026-12-30
+No post is 24h old with data yet (0 live), so nothing is changing today.
+Pivot: not enough proof yet, spreading across topics and testing family, dating, money_work.
+Schedule: posting windows unchanged (need more data).
+Queue: +0 new posts, 20 ready (~10 days).
